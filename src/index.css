@@ -1,61 +1,37 @@
-/* ---------------------------------------------------------------------------
-   The ONLY CSS file in this project.
 
-   It contains no hand-written rules. Its two jobs are:
-     1. Import Tailwind.
-     2. Define design tokens (colours, fonts) that Tailwind turns into utility
-        classes you can use in JSX.
-
-   All actual styling happens via className="..." in the .jsx files.
---------------------------------------------------------------------------- */
 
 @import 'tailwindcss';
 
-/* In Tailwind v4 the config lives here, in CSS, instead of tailwind.config.js.
-   Every variable you define inside @theme becomes a utility class.
 
-   For example, --color-brand-600 below generates:
-       bg-brand-600   text-brand-600   border-brand-600   ring-brand-600  ...
-
-   So the palette is defined once, here, and used everywhere by name. This is
-   the single most useful thing to understand about the styling setup: if you
-   later decide the accent should be violet instead of blue, you change the
-   eleven lines below and the ENTIRE site follows. Nothing else needs editing. */
 @theme {
-  /* Accent blue — the "vivid blue" from the reference design. Used for the
-     logo mark, the accent words in headings, and every primary button.
-     50 is a barely-there tint used for soft page backgrounds; 600 is the
-     primary you'll see most; 700 is the hover state. */
-  --color-brand-50: #eff5ff;
-  --color-brand-100: #dbe8fe;
-  --color-brand-200: #bfd7fe;
-  --color-brand-300: #93bbfd;
-  --color-brand-400: #609afa;
-  --color-brand-500: #3b82f6;
-  --color-brand-600: #2563eb;
-  --color-brand-700: #1d4ed8;
-  --color-brand-800: #1e40af;
-  --color-brand-900: #1e3a8a;
-  --color-brand-950: #172554;
+  --color-brand-50: #f6f6f6;
+  --color-brand-100: #e7e7e7;
+  --color-brand-200: #d1d1d1;
+  --color-brand-300: #b0b0b0;
+  --color-brand-400: #888888;
+  --color-brand-500: #4d4d4d;
+  --color-brand-600: #111111;
+  --color-brand-700: #000000;
+  --color-brand-800: #000000;
+  --color-brand-900: #000000;
+  --color-brand-950: #000000;
 
-  /* Neutral greys for body text, borders and backgrounds.
+  /* Greys for body text, borders and backgrounds.
+
         ink-900 -> headings        ink-500 -> body/muted text
         ink-200 -> borders         ink-50  -> subtle fills */
-  --color-ink-50: #f8fafc;
-  --color-ink-100: #f1f5f9;
-  --color-ink-200: #e2e8f0;
-  --color-ink-300: #cbd5e1;
-  --color-ink-400: #94a3b8;
-  --color-ink-500: #64748b;
-  --color-ink-600: #475569;
-  --color-ink-700: #334155;
-  --color-ink-800: #1e293b;
-  --color-ink-900: #0f172a;
+  --color-ink-50: #fafafa;
+  --color-ink-100: #f5f5f5;
+  --color-ink-200: #e5e5e5;
+  --color-ink-300: #d4d4d4;
+  --color-ink-400: #a3a3a3;
+  --color-ink-500: #737373;
+  --color-ink-600: #525252;
+  --color-ink-700: #404040;
+  --color-ink-800: #262626;
+  --color-ink-900: #171717;
 
-  /* A clean neo-grotesque stack. Inter is listed first in case you ever add
-     it, but it is NOT downloaded — the browser falls back to Segoe UI on
-     Windows, which is a very close match. No network request, so the page
-     renders instantly and works offline. */
+  
   --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue',
     Arial, sans-serif;
 }

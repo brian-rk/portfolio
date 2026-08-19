@@ -5,31 +5,22 @@ export default function Home() {
   return (
 
     <section className="bg-linear-to-b from-white to-brand-50/60">
-      {/* The two-column grid. On phones it's one column (text, then image);
-          `lg:grid-cols-2` splits it side-by-side from 1024px up.
-          `items-stretch` makes both columns the same height, which is what
-          lets the left column push its paragraph down to align with the
-          bottom of the image. */}
+
       <div className="mx-auto grid max-w-6xl items-stretch gap-12 px-6 py-16 lg:grid-cols-2 lg:gap-16 lg:py-24">
-        {/* ---------------- Left column: the pitch ---------------- */}
-        {/* `justify-between` pins the heading to the top and the
-            paragraph+button group to the bottom of the column. That vertical
-            split is what gives the reference design its confident, airy feel
-            — the big empty middle is deliberate, not a mistake. */}
+       
         <div className="flex flex-col justify-between gap-12">
           
           <h1 className="text-balance text-4xl font-bold leading-[1.1] tracking-tight text-ink-900 sm:text-5xl lg:text-6xl">
             Building thoughtful software,{' '}
-            {/* The accent phrase. A <span> is used rather than a separate
-                element so it flows inline and wraps naturally with the rest
-                of the sentence. */}
-            <span className="text-brand-600">every day</span>
+
+            {/* In monochrome the accent can't be a different hue, so it's a
+                different WEIGHT of the same colour: the trailing phrase drops
+                back to grey while the main statement stays black. */}
+            <span className="text-ink-400">every day</span>
           </h1>
 
           <div className="max-w-md">
-            {/* TODO: replace with your own two-line summary. Keep it short —
-                the hero paragraph is a hook, not a biography. The full story
-                belongs on the About page. */}
+
             <p className="text-sm leading-relaxed text-ink-500">
               I design and build web applications end to end, from the
               interface down to the database. Currently open to internships,
